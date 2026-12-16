@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Skiing | Andrew Maskovich</title>
+    <link rel="stylesheet" href="css/skiing.css">
+</head>
+<body>
+
+    <!-- Div 1: navigation bar (stays at the top with position: sticky) -->
+    <div class="nav" id="top">
+        <a href="index.html">My Résumé</a>
+        <a href="skigame.html">Ski Game</a>
+        <a href="#video">Video</a>
+        <a href="#passes">Pass Map</a>
+    </div>
+
+    <!-- Div 2: main content, centered on the page -->
+    <div class="content">
+
+        <h1>Why I Love Skiing</h1>
+        <img src="images/wasatch.svg" alt="Illustration of snowy mountains with a chairlift">
+
+        <p>
+            Living in Salt Lake City puts some of the best snow in the country less than an hour away.
+            Skiing is the one place where I'm not thinking about work or exams. It's just the next turn.
+        </p>
+
+        <h2>My Ski Day</h2>
+        <ol>
+            <li>Check the conditions
+                <ul>
+                    <li>New snow overnight</li>
+                    <li>Canyon road updates</li>
+                </ul>
+            </li>
+            <li>Pack the gear
+                <ul>
+                    <li>Skis, boots, and poles</li>
+                    <li>Helmet and goggles</li>
+                </ul>
+            </li>
+            <li>Get to first chair and ski until my legs give out</li>
+        </ol>
+
+        <!-- Div 3: video section -->
+        <div class="section" id="video">
+            <h2>Favorite Ski Video</h2>
+            <div class="video-frame">
+                <iframe src="https://www.youtube.com/embed/R1NagZN2kjY"
+                        title="One of Those Days 3 - Candide Thovex"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Div 4: Tableau section -->
+        <div class="section" id="passes">
+            <h2>Ski Pass Map</h2>
+            <p>Use the dropdown in the top-left of the chart to compare ski passes.</p>
+            <div class="tableau-frame">
+                <iframe src="https://public.tableau.com/views/SkiResortPassComparison/Dashboard1?:showVizHome=no&amp;:embed=true&amp;:toolbar=bottom"
+                        title="Ski Resort Pass Comparison - interactive Tableau dashboard"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <p class="links">
+            <a href="#top">Back to top</a> |
+            <a href="index.html">My Résumé</a> |
+            <a href="skigame.html">Play the Ski Game</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
