@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbe9f5"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- slope -->
+  <polygon points="0,140 400,290 400,300 0,300" fill="#ffffff"/>
+  <path d="M0,140 L400,290" stroke="#b7cde0" stroke-width="3"/>
+  <!-- powder spray -->
+  <g fill="#ffffff" stroke="#c9dbea" stroke-width="2">
+    <circle cx="120" cy="190" r="22"/>
+    <circle cx="95" cy="175" r="16"/>
+    <circle cx="140" cy="168" r="14"/>
+    <circle cx="75" cy="196" r="12"/>
+  </g>
+  <!-- skis -->
+  <line x1="150" y1="200" x2="290" y2="252" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <line x1="160" y1="212" x2="300" y2="264" stroke="#c0392b" stroke-width="7" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M210,226 L228,186 L250,236" stroke="#1d2f45" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- body (jacket) -->
+  <path d="M228,186 L252,128" stroke="#1f4e79" stroke-width="30" stroke-linecap="round"/>
+  <!-- arms + poles -->
+  <path d="M246,140 L210,160" stroke="#1f4e79" stroke-width="12" stroke-linecap="round"/>
+  <path d="M252,138 L290,168" stroke="#1f4e79" stroke-width="12" stroke-linecap="round"/>
+  <line x1="210" y1="160" x2="168" y2="236" stroke="#444" stroke-width="3"/>
+  <line x1="290" y1="168" x2="320" y2="258" stroke="#444" stroke-width="3"/>
+  <!-- head, helmet, goggles -->
+  <circle cx="262" cy="102" r="20" fill="#f0c9a0"/>
+  <path d="M242,100 A20,20 0 0 1 282,96 L282,92 A22,22 0 0 0 240,96 Z" fill="#e67e22"/>
+  <path d="M241,98 A21,21 0 0 1 283,94 L283,88 A23,23 0 0 0 240,92 Z" fill="#e67e22"/>
+  <rect x="252" y="98" width="30" height="10" rx="5" fill="#f1c40f" stroke="#333" stroke-width="2"/>
+</svg>

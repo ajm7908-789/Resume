@@ -1,0 +1,50 @@
+/* custom.css: my overrides for the Clean Blog theme's resume page */
+
+.resume-heading {
+    text-decoration: underline;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.resume-heading:first-child {
+    margin-top: 0;
+}
+
+.resume-entry {
+    margin-bottom: 1.75rem;
+}
+
+/* Company name on the left, dates on the right */
+.company-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+}
+
+.company-header h3 {
+    margin: 0;
+}
+
+.company-header .dates {
+    color: #6c757d;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.job-title {
+    display: block;
+    font-style: italic;
+    color: #495057;
+    margin-bottom: 0.4rem;
+}
+
+.resume-entry ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+.resume-entry li {
+    margin-bottom: 0.3rem;
+}

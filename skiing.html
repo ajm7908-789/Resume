@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chasing Powder | Andrew Maskovich</title>
+    <link rel="stylesheet" href="css/skiing.css">
+</head>
+<body>
+
+    <!-- Top navigation bar (div #1: positioned with position: sticky) -->
+    <div class="topbar" id="top">
+        <div class="topbar-inner">
+            <a class="brand" href="#top">Chasing Powder</a>
+            <div class="nav-links">
+                <a href="index.html">My Résumé</a>
+                <a href="skigame.html">Play Ski Game</a>
+                <a href="#ritual">Ski Day</a>
+                <a href="#video">Video</a>
+                <a href="#passes">Pass Map</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero banner (div #2: position: relative with an absolutely positioned caption) -->
+    <div class="hero">
+        <img class="hero-img" src="images/wasatch.svg" alt="Illustration of snowy Wasatch mountains with a chairlift">
+        <div class="hero-caption">
+            <h1>Chasing Powder</h1>
+            <p>Why I spend every winter weekend in the Wasatch Mountains</p>
+        </div>
+    </div>
+
+    <!-- Main content wrapper (div #3: centered with a max-width) -->
+    <div class="page">
+
+        <!-- Two-column layout: main column + sidebar -->
+        <div class="layout">
+
+            <div class="main-column">
+
+                <div class="card" id="why">
+                    <h2>Why I Ski</h2>
+                    <p>
+                        Living in Salt Lake City means some of the best snow in the country is less than an hour
+                        from my front door. Utah's dry, light powder is the reason the state calls it
+                        <span class="highlight">"The Greatest Snow on Earth."</span> For me, skiing is the one
+                        place where I'm not thinking about work, sales numbers, or exams. It's just the next turn.
+                    </p>
+                    <img class="inline-img" src="images/skier.svg" alt="Illustration of a skier carving through powder">
+                    <p>
+                        I started skiing as a kid on family trips, and now I try to get up the canyon as often as my
+                        schedule allows. My favorite days are storm days, when the lifts are slow, the visibility is
+                        low, and every run has fresh tracks.
+                    </p>
+                </div>
+
+                <div class="card" id="ritual">
+                    <h2>My Perfect Ski Day</h2>
+                    <p>A good ski day runs on a pretty strict routine:</p>
+                    <ol class="steps">
+                        <li>
+                            Check conditions the night before
+                            <ul>
+                                <li>Overnight snowfall totals</li>
+                                <li>Wind holds on upper lifts</li>
+                                <li>Canyon road and traction law updates</li>
+                            </ul>
+                        </li>
+                        <li>
+                            Pack the car
+                            <ul>
+                                <li>Skis, boots, poles, and helmet</li>
+                                <li>Goggles with a low-light lens for storm days</li>
+                                <li>Snacks and a full water bottle</li>
+                            </ul>
+                        </li>
+                        <li>
+                            Get to the canyon before the traffic
+                            <ul>
+                                <li>Leave by 7:00 a.m. on powder days</li>
+                                <li>Be in the lift line before first chair</li>
+                            </ul>
+                        </li>
+                        <li>
+                            Ski hard until the legs give out
+                            <ul>
+                                <li>Hit the steeps while the snow is fresh</li>
+                                <li>Head to the trees once it gets tracked out</li>
+                            </ul>
+                        </li>
+                        <li>Après: something hot to eat and a long nap</li>
+                    </ol>
+                </div>
+
+                <div class="card" id="video">
+                    <h2>Ski Video I Never Get Tired Of</h2>
+                    <p>
+                        French freeskier Candide Thovex's <em>One of Those Days 3</em> is a five-minute,
+                        first-person run that turns an entire mountain into a terrain park. It's the video that
+                        made me want to ski more creatively.
+                    </p>
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/R1NagZN2kjY"
+                                title="One of Those Days 3 - Candide Thovex"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen></iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="side-box">
+                    <h3>On This Page</h3>
+                    <ul class="toc">
+                        <li><a href="#why">Why I Ski</a></li>
+                        <li><a href="#ritual">My Perfect Ski Day</a></li>
+                        <li><a href="#video">Favorite Ski Video</a></li>
+                        <li><a href="#passes">Ski Pass Map</a></li>
+                        <li><a href="#trail-signs">Trail Ratings</a></li>
+                    </ul>
+                </div>
+
+                <div class="side-box" id="trail-signs">
+                    <h3>Know Your Trail Signs</h3>
+                    <ul class="signs">
+                        <li><span class="sign green"></span>Green circle: easiest</li>
+                        <li><span class="sign blue"></span>Blue square: intermediate</li>
+                        <li><span class="sign black"></span>Black diamond: advanced</li>
+                        <li><span class="sign black"></span><span class="sign black"></span>Double black: experts only</li>
+                    </ul>
+                </div>
+
+                <div class="side-box">
+                    <h3>Utah Favorites</h3>
+                    <ul class="plain">
+                        <li><strong>Alta</strong>: skiers only, deep snow</li>
+                        <li><strong>Snowbird</strong>: steep terrain and the tram</li>
+                        <li><strong>Brighton</strong>: great night skiing</li>
+                        <li><strong>Solitude</strong>: shorter lift lines</li>
+                    </ul>
+                </div>
+
+                <div class="side-box game-promo">
+                    <h3>Think You Can Ski?</h3>
+                    <p>Dodge trees, hit jumps, and outrun the avalanche in my ski game.</p>
+                    <a class="button" href="skigame.html">Play Powder Run</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Full-width Tableau section -->
+        <div class="card wide" id="passes">
+            <h2>Where Can a Ski Pass Take You?</h2>
+            <p>
+                Picking a season pass is a big decision for a Utah skier. This live Tableau dashboard (by Tableau
+                Public author Ben) maps every partner resort for each major pass. Use the dropdown in the top-left
+                corner to switch passes, and click any resort on the map for details.
+            </p>
+            <div class="tableau-frame">
+                <iframe src="https://public.tableau.com/views/SkiResortPassComparison/Dashboard1?:showVizHome=no&amp;:embed=true&amp;:toolbar=bottom"
+                        title="Ski Resort Pass Comparison - interactive Tableau dashboard"
+                        allowfullscreen></iframe>
+            </div>
+            <p class="source">
+                Source: <a href="https://public.tableau.com/app/profile/griz/viz/SkiResortPassComparison/Dashboard1" target="_blank" rel="noopener">Ski Resort Pass Comparison on Tableau Public</a>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>
+            <a href="#top">Back to top &uarr;</a>
+            &nbsp;|&nbsp;
+            <a href="index.html">Back to my résumé</a>
+            &nbsp;|&nbsp;
+            <a href="skigame.html">Play Powder Run</a>
+        </p>
+        <p class="small">&copy; 2026 Andrew Maskovich. Built from scratch with HTML and CSS.</p>
+    </div>
+
+</body>
+</html>
